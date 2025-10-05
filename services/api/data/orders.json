@@ -1,0 +1,15 @@
+[
+  {
+    "id": "ord_0001",
+    "items": [
+      { "id": "green-saree", "name": "Emerald Green Saree", "price": 5999, "qty": 1 }
+    ],
+    "customer": {
+      "name": "First Order Example",
+      "phone": "9999999999",
+      "address": "Jaipur"
+    },
+    "status": "new",
+    "createdAt": "2025-09-26T12:00:00.000Z"
+  }
+]

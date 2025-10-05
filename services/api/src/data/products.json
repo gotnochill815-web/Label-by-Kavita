@@ -1,0 +1,41 @@
+{
+  "products": [
+    {
+      "id": "green-saree",
+      "name": "Emerald Green Saree",
+      "category": "Indian Wear",
+      "price": 5999,
+      "image": "http://127.0.0.1:5500/apps/customer-site/public/images/products/green-saree.jpg",
+      "model3D": "",
+      "description": "Flowy chiffon saree paired with a modern blouse featuring delicately embellished sleeves."
+    },
+    {
+      "id": "embroidered-gown",
+      "name": "Powder Blue Embroidered Gown",
+      "category": "Indo-Western",
+      "price": 6499,
+      "image": "http://127.0.0.1:5500/apps/customer-site/public/images/products/embroidered-gown.jpg",
+      "model3D": "",
+      "description": "Intricately embroidered gown with matching vest — sophistication with festive charm."
+    },
+    {
+      "id": "royal-blue-dress",
+      "name": "Royal Blue Evening Dress",
+      "category": "Western Wear",
+      "price": 4999,
+      "image": "http://127.0.0.1:5500/apps/customer-site/public/images/products/blue-dress.jpg",
+      "model3D": "",
+      "description": "Elegant A-line satin dress with a graceful flow — perfect for evening gatherings and celebrations."
+    },
+    {
+      "id": "crimson-coords",
+      "name": "Crimson Casual Co-ords",
+      "category": "Western Wear",
+      "price": 2999,
+      "image": "http://127.0.0.1:5500/apps/customer-site/public/images/products/family-matching.jpg",
+      "model3D": "",
+      "description": "Bold yet comfy matching shirt-dresses — perfect for group styling and day events."
+    }
+  ]
+}
+

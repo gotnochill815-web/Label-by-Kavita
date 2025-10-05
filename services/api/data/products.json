@@ -1,0 +1,57 @@
+[
+  {
+    "id": "green-saree",
+    "name": "Emerald Green Saree",
+    "category": "Indian Wear",
+    "price": 5999,
+    "image": "/images/products/indian-2.jpg",
+    "description": "Flowy chiffon saree paired with a modern blouse."
+  },
+  {
+    "id": "indian-orange",
+    "name": "Festive Orange Set",
+    "category": "Indian Wear",
+    "price": 6299,
+    "image": "/images/products/indian-orange.jpg",
+    "description": "Vibrant festive look with elegant detailing."
+  },
+  {
+    "id": "embroidered-gown",
+    "name": "Powder Blue Embroidered Gown",
+    "category": "Indo-Western",
+    "price": 6499,
+    "image": "/images/products/indo-1.jpg",
+    "description": "Intricately embroidered gown with matching vest."
+  },
+  {
+    "id": "fusion-4-indo",
+    "name": "Fusion Draped Set",
+    "category": "Indo-Western",
+    "price": 6299,
+    "image": "/images/products/fusion-4.jpg",
+    "description": "A playful Indo-Western take on draping."
+  },
+  {
+    "id": "western-blue",
+    "name": "Royal Blue Evening Dress",
+    "category": "Western Wear",
+    "price": 4999,
+    "image": "/images/products/western-3.jpg",
+    "description": "Elegant A-line satin dress for evening gatherings."
+  },
+  {
+    "id": "western-pink",
+    "name": "Blush Day Dress",
+    "category": "Western Wear",
+    "price": 4699,
+    "image": "/images/products/western-pink.jpg",
+    "description": "Playful day dress with a modern silhouette."
+  }
+]
+
+
+
+
+
+
+

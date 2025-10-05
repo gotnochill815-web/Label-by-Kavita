@@ -1,0 +1,58 @@
+/* ============== ABOUT ============== */
+.about-hero{
+  background: radial-gradient(1200px 400px at 10% -10%, #ffd5e6 0%, transparent 70%),
+              radial-gradient(1200px 400px at 90% -10%, #ffe6f2 0%, transparent 70%),
+              #fff;
+  padding: 64px 0 48px;
+  text-align: left;
+}
+.about-hero .badge{
+  display:inline-block; padding:6px 12px; border-radius:999px;
+  background:#ffe6f0; border:1px solid #f3b6cf; color:#a50f5e; font-weight:600;
+}
+.about-hero h1{ margin:14px 0 8px; color:#7a0c3e; }
+.about-hero .lead{ max-width:780px; color:#7a2748; }
+
+.about-cta{ display:flex; gap:12px; margin-top:18px; }
+.btn{ display:inline-flex; align-items:center; justify-content:center; padding:12px 18px; border-radius:999px; font-weight:700; text-decoration:none; }
+.btn-primary{ background:#be1755; color:#fff; box-shadow:0 8px 30px rgba(190, 23, 85, .18); }
+.btn-primary:hover{ transform:translateY(-1px); box-shadow:0 10px 34px rgba(190,23,85,.24); }
+.btn-outline{ border:1px solid #f3b6cf; color:#a50f5e; background:#fff; }
+.btn-outline:hover{ box-shadow:0 8px 24px rgba(165, 15, 94, .12); }
+
+.about-grid{
+  display:grid; gap:18px; grid-template-columns: repeat(12, 1fr);
+  margin:32px auto;
+}
+.about-card{
+  grid-column: span 6;
+  background:#fff; border:1px solid #f8d0e2; border-radius:18px;
+  padding:18px 18px 14px; box-shadow:0 10px 40px rgba(190,23,85,.05);
+}
+@media (max-width: 900px){
+  .about-card{ grid-column:1 / -1; }
+}
+.ticks{ padding-left:1.25rem; margin:10px 0 0; }
+.ticks li{ margin:6px 0; list-style: '✓ '; color:#7a2748; }
+
+.about-stats{
+  display:grid; grid-template-columns: repeat(12, 1fr); gap:18px; margin:12px auto 24px;
+}
+.stat{
+  grid-column: span 4;
+  background:#fff0f6; border:1px solid #f8d0e2; border-radius:18px;
+  padding:18px; text-align:center;
+}
+.stat .num{ font-size:30px; font-weight:800; color:#a50f5e; line-height:1.1; }
+.stat .label{ color:#7a2748; margin-top:6px; }
+@media (max-width: 900px){
+  .stat{ grid-column: span 12; }
+}
+
+.timeline{ margin:10px 0 0; padding:0; list-style:none; }
+.timeline li{ position:relative; padding-left:60px; margin:12px 0; }
+.timeline li span{
+  position:absolute; left:0; top:0; font-weight:800; color:#a50f5e;
+  background:#ffe6f0; border:1px solid #f3b6cf; padding:4px 10px; border-radius:999px;
+}
+

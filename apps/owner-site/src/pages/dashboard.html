@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Admin — Label by Kavita</title>
+  <link rel="stylesheet" href="../css/admin.css" />
+</head>
+<body>
+
+<header class="admin-head">
+  <a class="brand" href="#">
+    <img src="../../customer-site/public/images/logo.png" alt="Logo" />
+    <div>
+      <div class="name">Admin — Label by Kavita</div>
+      <div class="tag">Owners only</div>
+    </div>
+  </a>
+  <div class="head-right"><span class="badge">Secure Area</span></div>
+</header>
+
+<main class="container center-col">
+  <div class="card" style="max-width:460px;width:100%">
+    <h2 style="margin:0 0 6px;color:var(--pink)">Sign in</h2>
+    <p class="help" style="margin:0 0 16px">Use your owner credentials to access the dashboard.</p>
+
+    <div id="login-error" class="error" style="display:none;margin-bottom:12px"></div>
+
+    <form id="login-form" class="form-grid">
+      <label>
+        <div class="help">Email</div>
+        <input name="email" type="email" class="input" placeholder="owner@labelbykavita.com" required />
+      </label>
+
+      <label>
+        <div class="help">Password</div>
+        <input name="password" type="password" class="input" placeholder="••••••••" required />
+      </label>
+
+      <button class="btn btn-primary" type="submit">Login</button>
+    </form>
+  </div>
+</main>
+
+<footer class="footer-bar">© 2025 Label by Kavita. All rights reserved.</footer>
+
+<!-- JS -->
+<script src="../js/api-base.js"></script>
+<script src="../js/auth.js"></script>
+</body>
+</html>
+
+

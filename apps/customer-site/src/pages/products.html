@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Collections — Label by Kavita</title>
+  <link rel="stylesheet" href="../css/style.css"/>
+  <link rel="stylesheet" href="../css/animations.css"/>
+</head>
+<body class="page-products">
+
+  <!-- Top Nav (Myntra-like) -->
+  <header class="topbar">
+    <div class="container nav-flex">
+      <a class="brand" href="index.html">
+        <img src="../../public/images/logo.png" alt="Label by Kavita Logo"/>
+        <div class="brand-text">
+          <strong>Label by Kavita</strong>
+          <small>Fusion Worn with Grace</small>
+        </div>
+      </a>
+
+      <nav class="main-tabs">
+        <a href="index.html">Home</a>
+        <a class="active" href="products.html">Collections</a>
+        <a href="cart.html">Cart</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="search-wrap">
+        <span class="icon">🔍</span>
+        <input id="searchInput" type="search" placeholder="Search for products, styles and more"/>
+      </div>
+
+      <div class="icons">
+        <button id="btnProfile" title="Profile">👤</button>
+        <button id="btnWishlist" title="Wishlist"><span id="wishCount">0</span>🤍</button>
+        <a class="bag" href="cart.html" title="Bag"><span id="cartCount">0</span>🛍️</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Category Chips -->
+  <section class="container chip-row">
+    <button class="chip active" data-show="all">Show all</button>
+    <button class="chip" data-show="indian">Indian</button>
+    <button class="chip" data-show="indo">Indo-Western</button>
+    <button class="chip" data-show="western">Western</button>
+  </section>
+
+  <!-- Content -->
+  <main class="container products-layout">
+    <!-- Filters (left) -->
+    <aside class="filters">
+      <h3>Filters</h3>
+
+      <div class="fblock">
+        <h4>Price</h4>
+        <label><input type="radio" name="price" value="" checked> Any</label>
+        <label><input type="radio" name="price" value="0-3999"> Up to ₹3,999</label>
+        <label><input type="radio" name="price" value="4000-5999"> ₹4,000–₹5,999</label>
+        <label><input type="radio" name="price" value="6000-9999"> ₹6,000+</label>
+      </div>
+
+      <div class="fblock">
+        <h4>Sort</h4>
+        <select id="sortSelect">
+          <option value="">Recommended</option>
+          <option value="priceAsc">Price: Low to High</option>
+          <option value="priceDesc">Price: High to Low</option>
+          <option value="nameAsc">Name: A → Z</option>
+        </select>
+      </div>
+
+      <div class="fblock">
+        <button id="clearFilters" class="btn-outline block">Clear all</button>
+      </div>
+    </aside>
+
+    <!-- Grid (right) -->
+    <section class="grid-wrap">
+      <h2 id="sec-indian" class="section-title">Indian Wear</h2>
+      <div id="grid-indian" class="grid"></div>
+
+      <h2 id="sec-indo" class="section-title">Indo-Western</h2>
+      <div id="grid-indo" class="grid"></div>
+
+      <h2 id="sec-western" class="section-title">Western</h2>
+      <div id="grid-western" class="grid"></div>
+    </section>
+  </main>
+
+  <!-- Try-On Modal -->
+  <div id="tryonModal" class="modal">
+    <div class="modal-box">
+      <button id="closeTryon" class="modal-close">✕</button>
+      <h3 id="tryonTitle">Try On</h3>
+      <div class="tryon-flex">
+        <div class="pane">
+          <label class="file-btn">
+            <input id="fileInput" type="file" accept="image/*"/>
+            Upload your photo
+          </label>
+          <img id="userPreview" alt="" style="display:none"/>
+        </div>
+        <div class="pane">
+          <div id="tryonResult" class="tryon-result">Your try-on preview will appear here.</div>
+          <button id="runTryon" class="btn">Run Try-On</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="foot-left">
+        <div class="tagline">Fusion Worn with Grace</div>
+      </div>
+      <div class="foot-right">
+        <div class="contact-lines">
+          <div>C-16 Netaji Subhash Nagar, 2nd Hari Marg, Tonk Road, Jaipur</div>
+          <div><a class="contact-link" href="tel:+919799675604">+91 9799675604</a></div>
+        </div>
+        <div class="socials">
+          <a class="social-btn whats" href="https://wa.me/919799675604" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="social-btn insta" href="https://www.instagram.com/label_by_kavita?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener">Instagram</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bar">© 2025 Label by Kavita. All rights reserved.</div>
+  </footer>
+
+  <!-- JS -->
+  <script src="../js/api.js"></script>
+  <script src="../js/products.js"></script>
+</body>
+</html>

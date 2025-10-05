@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Your Cart — Label by Kavita</title>
+
+  <!-- Main styles -->
+  <link rel="stylesheet" href="../css/style.css?v=2"/>
+  <link rel="stylesheet" href="../css/cart.css?v=2"/>
+
+  <!-- Fallback: keep logo small even if CSS fails -->
+  <style>
+    .header { padding: 10px 0; }
+    .nav-container{display:flex;align-items:center;justify-content:space-between;gap:16px;}
+    .logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+    .logo img{height:40px;width:auto;display:block}  /* <-- keeps the “K” small */
+    .nav a{margin:0 10px;text-decoration:none}
+    .container{max-width:1100px;margin:0 auto;padding:0 16px}
+    .alert{margin:10px 0;padding:12px;border-radius:8px;background:#fff0f6;border:1px solid #f3b6cf;color:#7a2748}
+    .alert.error{background:#ffe6ea;border-color:#ffb9c7;color:#7a1036}
+    .alert.success{background:#e9fbef;border-color:#bfead0;color:#145a32}
+    .cart-list{display:flex;flex-direction:column;gap:12px;margin:16px 0}
+    .cart-row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px;border:1px solid #f8d0e2;border-radius:14px;background:#fff}
+    .c-left{display:flex;gap:12px;align-items:center}
+    .thumb{width:84px;height:84px;object-fit:cover;border-radius:10px;border:1px solid #f3b6cf}
+    .title{font-weight:700}
+    .c-right{display:flex;align-items:center;gap:14px}
+    .qty{display:flex;align-items:center;gap:8px}
+    .qbtn{width:28px;height:28px;border:1px solid #f3b6cf;border-radius:8px;background:#fff;cursor:pointer}
+    .remove{width:32px;height:32px;border-radius:50%;border:1px solid #f3b6cf;background:#fff;cursor:pointer}
+    .cart-summary{display:flex;justify-content:space-between;gap:18px;align-items:flex-start;margin:14px 0;padding:14px;border:1px solid #f8d0e2;border-radius:14px;background:#fff}
+    .sum-left .row{display:flex;justify-content:space-between;gap:16px;margin:4px 0}
+    .sum-left .total{font-weight:800}
+    .order-form{display:grid;grid-template-columns:1fr 1fr auto;gap:10px;align-items:end}
+    .order-form .field{display:flex;flex-direction:column;gap:6px}
+    .order-form input{height:40px;padding:8px 10px;border:1px solid #f3b6cf;border-radius:10px}
+    .btn{height:40px;padding:0 16px;border-radius:999px;border:none;cursor:pointer}
+    .btn-primary{background:#be1755;color:#fff}
+    .footer{margin-top:30px}
+  </style>
+</head>
+<body class="pink">
+  <header class="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <!-- width/height are also set as a second safety net -->
+        <img src="../../public/images/logo.png" alt="Label by Kavita Logo" width="120" height="120"/>
+        <div class="sub">Fusion Worn with Grace</div>
+      </a>
+
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="products.html">Collections</a>
+        <a class="active" href="cart.html">Cart</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" style="padding-top: 18px;">
+    <h1>Your Cart</h1>
+
+    <div id="cart-empty" class="alert" style="display:none;">
+      Your cart is empty. <a href="products.html">Browse collections</a>.
+    </div>
+    <div id="cart-error" class="alert error" style="display:none;"></div>
+    <div id="cart-success" class="alert success" style="display:none;"></div>
+
+    <div id="cart-list" class="cart-list"></div>
+
+    <div id="cart-summary" class="cart-summary" style="display:none;">
+      <div class="sum-left">
+        <div class="row"><span>Items</span><strong id="sum-count">0</strong></div>
+        <div class="row"><span>Subtotal</span><strong id="sum-subtotal">₹0</strong></div>
+        <div class="row"><span>Shipping</span><strong>FREE</strong></div>
+        <div class="row total"><span>Total</span><strong id="sum-total">₹0</strong></div>
+      </div>
+
+      <form id="order-form" class="order-form">
+        <div class="field">
+          <label>Name</label>
+          <input id="order-name" type="text" placeholder="Your name" required />
+        </div>
+        <div class="field">
+          <label>Phone</label>
+          <input id="order-phone" type="tel" placeholder="Phone" required />
+        </div>
+        <button id="place-order" class="btn btn-primary" type="submit">Place Order</button>
+      </form>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="foot-left"><div class="tagline">Fusion Worn with Grace</div></div>
+      <div class="foot-right">
+        <div class="contact-lines">
+          <div>C-16 Netaji Subhash Nagar, 2nd Hari Marg, Tonk Road, Jaipur</div>
+          <div><a class="contact-link" href="tel:+919799675604">+91 9799675604</a></div>
+        </div>
+        <div class="socials">
+          <a class="social-btn whats" href="https://wa.me/919799675604" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="social-btn insta" href="https://www.instagram.com/label_by_kavita?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener">Instagram</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bar">© 2025 Label by Kavita. All rights reserved.</div>
+  </footer>
+
+  <!-- IMPORTANT: API base first, then cart logic -->
+  <script src="../js/api.js?v=2" defer></script>
+  <script src="../js/cart.js?v=2" defer></script>
+</body>
+</html>
+
+
+
+
+
+
